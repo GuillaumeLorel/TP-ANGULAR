@@ -1,0 +1,59 @@
+# LOREL Guillaume
+- time: "09:00"
+  end: "09:20"
+  title: "Accueil et introduction"
+  room: "Amphithéâtre"
+  kind: "pleniere"
+  talks:
+    - title: "Bienvenue aux CIM Days"
+      speaker: alice-martin
+
+- time: "09:20"
+  end: "10:10"
+  title: "Images et géométrie"
+  room: "Amphithéâtre"
+  kind: "pleniere"
+  highlight: true
+  talks:
+    - title: "Reconstruction 3D à partir d'images"
+      speaker: alice-martin
+
+- time: "10:10"
+  end: "10:30"
+  title: "Pause"
+  room: "Hall"
+  kind: "pause"
+  talks: []
+
+- time: "10:30"
+  end: "11:20"
+  title: "Applications de la vision"
+  room: "Salle C204"
+  kind: "atelier"
+  talks:
+    - title: "Détection et compréhension de scènes"
+      speaker: karim-benali
+    - title: "Du prototype à l'application"
+      speaker: claire-durand
+
+- time: "11:20"
+  end: "12:20"
+  title: "Géométrie discrète et analyse de formes"
+  room: "Amphithéâtre"
+  kind: "pleniere"
+  highlight: true
+  talks:
+    - title: "Extraction de paramètres géométriques sur des contours bruités"
+      speaker: bertrand-kerautret
+    - title: "De la géométrie discrète à la reconstruction 3D"
+      speaker: alice-martin
+
+- time: "14:00"
+  end: "15:30"
+  title: "Démonstrations étudiantes"
+  room: "Espace projets"
+  kind: "demo"
+  highlight: true
+  talks:
+    - title: "Projets image et multimédia du Master CIM"
+      speaker: claire-durand

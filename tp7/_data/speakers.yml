@@ -1,0 +1,28 @@
+# LOREL Guillaume
+- id: bertrand-kerautret
+  name: "Bertrand Kerautret"
+  affiliation: "Laboratoire LIRIS Lyon 2"
+  role: "Professeur"
+  topic: "Discrete Geometry"
+  bio: "Ses travaux portent sur l'extraction de paramètres géométriques."
+
+- id: alice-martin
+  name: "Alice Martin"
+  affiliation: "Laboratoire LIRIS"
+  role: "Maîtresse de conférences"
+  topic: "Reconstruction 3D"
+  bio: "Ses travaux portent sur la reconstruction de scènes et l'analyse géométrique."
+
+- id: karim-benali
+  name: "Karim Benali"
+  affiliation: "Studio PixelLab"
+  role: "Ingénieur R&D"
+  topic: "Vision par ordinateur"
+  bio: "Il développe des méthodes d'analyse d'images pour des applications industrielles."
+
+- id: claire-durand
+  name: "Claire Durand"
+  affiliation: "Université Lumière Lyon 2"
+  role: "Enseignante-chercheuse"
+  topic: "Multimédia interactif"
+  bio: "Elle s'intéresse aux interfaces immersives et aux nouvelles formes d'interaction."

@@ -1,0 +1,23 @@
+---
+layout: default
+title: À propos
+---
+<section class="page-header"><div class="container">
+  <p class="hero-kicker">Master CIM</p><h1 class="section-title">À propos des CIM Days</h1>
+  <p class="lead mb-0">{{ site.data.information.description }}</p>
+</div></section>
+<section class="container py-5">
+  <div class="row g-4">
+    <div class="col-lg-8">
+      <h2 class="h4 section-title">Une journée autour de l'image et du multimédia</h2>
+      <p>Les CIM Days sont une journée fictive de rencontres scientifiques et professionnelles associée au Master CIM. Elle permet de présenter des méthodes, des applications et des projets réalisés dans les domaines de l'image et des médias numériques.</p>
+      <p>Le site est généré avec Jekyll à partir de pages Markdown/HTML, de templates Liquid et de fichiers de données YAML.</p>
+    </div>
+    <div class="col-lg-4"><div class="info-card">
+      <h2 class="h5 section-title">Informations pratiques</h2>
+      <p class="mb-1"><strong>Date :</strong> {{ site.data.information.date }}</p>
+      <p class="mb-1"><strong>Lieu :</strong> {{ site.data.information.location }}</p>
+      <p class="mb-0"><strong>Contact :</strong> <a href="mailto:{{ site.data.information.email }}">{{ site.data.information.email }}</a></p>
+    </div></div>
+  </div>
+</section>

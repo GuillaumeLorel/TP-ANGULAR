@@ -1,0 +1,24 @@
+# LOREL Guillaume
+name: "CIM Days 2027"
+subtitle: "Computer Imaging & Multimedia"
+date: "Jeudi 18 mars 2027"
+location: "Université Lumière Lyon 2 — Campus Porte des Alpes, bâtiment K"
+city: "Bron, France"
+email: "cim-days@univ-lyon2.fr"
+description: >-
+  Une journée de rencontres autour de l'image, de la géométrie, de la 3D,
+  de la vision par ordinateur et des expériences multimédias, ouverte aux
+  étudiants, chercheurs et professionnels.
+
+practical:
+  - label: "Accès"
+    value: "Tram T2, arrêt Europe – Université"
+  - label: "Inscription"
+    value: "Gratuite mais obligatoire avant le 1er mars 2027"
+  - label: "Déjeuner"
+    value: "Buffet offert à 12h20 dans le hall du bâtiment K"
+
+last_minute:
+  - "La session « Géométrie discrète et analyse de formes » a été ajoutée à 11h20."
+  - "Les démonstrations étudiantes ont lieu dans l'espace projets (rez-de-chaussée)."
+  - "Pensez à apporter votre carte étudiante pour le badge d'accès."

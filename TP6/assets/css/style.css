@@ -1,0 +1,35 @@
+:root { --cim-navy: #142b4d; --cim-blue: #2366b1; --cim-pale: #edf4fc; }
+body { color: #243247; background: #f7f9fc; }
+.site-nav, .site-footer { background: var(--cim-navy); }
+.navbar-brand span { color: #8fc2ff; }
+.hero { background: linear-gradient(115deg, #e7f1ff, #f8fbff 65%); border-bottom: 1px solid #dce7f4; }
+.hero-inner { padding-top: 5rem; padding-bottom: 5rem; }
+.hero-kicker { color: var(--cim-blue); letter-spacing: .12em; font-weight: 700; text-transform: uppercase; }
+.hero h1 { color: var(--cim-navy); font-size: clamp(2.6rem, 6vw, 4.6rem); font-weight: 800; }
+.section-title { color: var(--cim-navy); font-weight: 750; }
+.info-card, .speaker-card, .session-card { border: 1px solid #e0e8f2; border-radius: 1rem; background: white; box-shadow: 0 8px 24px rgba(20,43,77,.05); }
+.info-card { height: 100%; padding: 1.5rem; }
+.speaker-card { padding: 1.25rem; height: 100%; }
+.session-card { padding: 1.25rem; margin-bottom: 1rem; }
+.session-time { color: var(--cim-blue); font-weight: 800; font-variant-numeric: tabular-nums; }
+.kind-badge { background: var(--cim-pale); color: var(--cim-blue); }
+.btn-cim { background: var(--cim-blue); color: white; border: 0; }
+.btn-cim:hover { background: var(--cim-navy); color: white; }
+.page-header { background: var(--cim-pale); padding: 3rem 0; }
+.site-footer { color: white; }
+.site-footer a { color: #cfe4ff; text-decoration: none; }
+
+/* Programme : un badge différent selon session.kind - LOREL Guillaume */
+.session-time { min-width: 7.5rem; }
+.kind-pleniere { background: #e3edfb; color: #1d4f91; }
+.kind-atelier { background: #e6f5ea; color: #1e7b3c; }
+.kind-demo { background: #f3e8fb; color: #7a3fa8; }
+.kind-pause { background: #f1f3f5; color: #6c757d; }
+
+/* Partie VI : mise en évidence des sessions plénières et temps forts */
+.section-title .kind-badge { margin-left: .5rem; }
+.session-pleniere { border-left: 6px solid var(--cim-blue); padding-left: calc(1.25rem - 5px); background: linear-gradient(90deg, #f3f8ff, #fff 40%); }
+.session-pleniere .session-time::after { content: "★ Plénière"; display: block; font-size: .75rem; font-weight: 700; color: var(--cim-navy); margin-top: .25rem; }
+.highlight-card { border-top: 4px solid var(--cim-blue); }
+.highlight-time { color: var(--cim-blue); font-weight: 800; font-variant-numeric: tabular-nums; }
+.practical-list dt { color: var(--cim-navy); }

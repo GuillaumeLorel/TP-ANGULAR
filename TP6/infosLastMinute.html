@@ -1,0 +1,15 @@
+---
+layout: default
+title: Infos Last Minute
+---
+<!-- LOREL Guillaume -->
+<section class="container py-5">
+  <div class="alert alert-info">Info importante !</div>
+  {% if site.data.information.last_minute %}
+    <ul class="list-group">
+      {% for info in site.data.information.last_minute %}
+        <li class="list-group-item">{{ info }}</li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+</section>

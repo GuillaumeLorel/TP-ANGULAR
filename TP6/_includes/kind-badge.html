@@ -1,0 +1,10 @@
+{% comment %} LOREL Guillaume {% endcomment %}
+{% comment %} Badge du type de session : include kind-badge.html kind=session.kind {% endcomment %}
+{% case include.kind %}
+  {% when "pleniere" %}{% assign kind_label = "Plénière" %}
+  {% when "atelier" %}{% assign kind_label = "Atelier" %}
+  {% when "demo" %}{% assign kind_label = "Démonstration" %}
+  {% when "pause" %}{% assign kind_label = "Pause" %}
+  {% else %}{% assign kind_label = include.kind %}
+{% endcase %}
+<span class="badge kind-badge kind-{{ include.kind }} align-middle">{{ kind_label }}</span>

@@ -1,0 +1,11 @@
+{% comment %} LOREL Guillaume {% endcomment %}
+{% comment %} Carte réutilisable : include speaker-card.html speaker=speaker {% endcomment %}
+<div class="speaker-card">
+  <h3 class="h5 section-title">{{ include.speaker.name }}</h3>
+  <p class="mb-1">{{ include.speaker.role }}</p>
+  <p class="text-secondary mb-1">{{ include.speaker.affiliation }}</p>
+  <span class="badge kind-badge">{{ include.speaker.topic }}</span>
+  {% if include.speaker.bio %}
+    <p class="small mt-3 mb-0">{{ include.speaker.bio }}</p>
+  {% endif %}
+</div>

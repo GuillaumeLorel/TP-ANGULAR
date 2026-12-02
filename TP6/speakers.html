@@ -1,0 +1,19 @@
+---
+layout: default
+title: Intervenants
+---
+<!-- LOREL Guillaume -->
+<section class="page-header"><div class="container"><p class="hero-kicker">CIM Days 2027</p><h1 class="section-title">Intervenants</h1><p class="lead mb-0">Découvrez les personnes qui participeront à cette journée.</p></div></section>
+<section class="container py-5">
+  <div class="row g-3">
+    {% if site.data.speakers.size > 0 %}
+      {% for speaker in site.data.speakers %}
+        <div class="col-md-6 col-lg-4">
+          {% include speaker-card.html speaker=speaker %}
+        </div>
+      {% endfor %}
+    {% else %}
+      <div class="col-12"><p class="text-secondary mb-0">Aucun intervenant n'est encore annoncé.</p></div>
+    {% endif %}
+  </div>
+</section>

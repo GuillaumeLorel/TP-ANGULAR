@@ -1,0 +1,67 @@
+---
+layout: default
+title: Bienvenue aux CIM Days
+---
+<!-- LOREL Guillaume -->
+<section class="hero">
+  <div class="container hero-inner">
+    <p class="hero-kicker">Master CIM · Journée scientifique</p>
+    <h1>{{ site.data.information.name }}</h1>
+    <p class="lead col-lg-8">{{ site.data.information.description }}</p>
+    <p class="mt-4 fw-semibold">{{ site.data.information.date }} <span class="mx-2">·</span> {{ site.data.information.location }}</p>
+    <a class="btn btn-cim btn-lg mt-2" href="{{ '/programme.html' | relative_url }}">Découvrir le programme</a>
+  </div>
+</section>
+<section class="container py-5">
+  <div class="row g-4">
+    <div class="col-md-4"><div class="info-card">
+      <h2 class="h5 section-title">Une journée de partage</h2>
+      <p>Rencontrer des chercheurs et professionnels, découvrir des travaux et échanger autour des images et des médias numériques.</p>
+    </div></div>
+    <div class="col-md-4"><div class="info-card">
+      <h2 class="h5 section-title">Un programme varié</h2>
+      <p>Conférences, ateliers et démonstrations étudiantes rythment cette journée consacrée au Master CIM.</p>
+    </div></div>
+    <div class="col-md-4"><div class="info-card">
+      <h2 class="h5 section-title">Des intervenants</h2>
+      <p>Des spécialistes de la vision, de la géométrie, de l'image et du multimédia viennent partager leur expérience.</p>
+    </div></div>
+  </div>
+</section>
+<section class="container pb-5">
+  <h2 class="section-title mb-3">Les temps forts</h2>
+  {% assign temps_forts = site.data.sessions | where: "highlight", true %}
+  <div class="row g-3">
+    {% for session in temps_forts %}
+      <div class="col-md-4">
+        <div class="info-card highlight-card">
+          <p class="highlight-time mb-1">{{ session.time }}–{{ session.end }}</p>
+          <h3 class="h5 section-title mb-1">{{ session.title }}</h3>
+          <p class="text-secondary small mb-2">Lieu : {{ session.room }}</p>
+          {% include kind-badge.html kind=session.kind %}
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+<section class="container pb-5">
+  <div class="info-card">
+    <h2 class="h4 section-title mb-3">Informations pratiques</h2>
+    <dl class="row practical-list mb-0">
+      {% for info in site.data.information.practical %}
+        <dt class="col-sm-3">{{ info.label }}</dt>
+        <dd class="col-sm-9">{{ info.value }}</dd>
+      {% endfor %}
+    </dl>
+  </div>
+</section>
+<section class="container pb-5">
+  <h2 class="section-title mb-3">Quelques intervenants</h2>
+  <div class="row g-3">
+    {% for speaker in site.data.speakers limit:3 %}
+      <div class="col-md-4">
+        {% include speaker-card.html speaker=speaker %}
+      </div>
+    {% endfor %}
+  </div>
+</section>

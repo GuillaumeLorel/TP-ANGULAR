@@ -1,0 +1,11 @@
+# Site généré et caches Jekyll
+_site/
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+
+# Énoncé (support de cours)
+/TP6.pdf
+
+# macOS
+.DS_Store

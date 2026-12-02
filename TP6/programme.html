@@ -1,0 +1,43 @@
+---
+layout: default
+title: Programme
+---
+<!-- LOREL Guillaume -->
+<section class="page-header"><div class="container"><p class="hero-kicker">CIM Days 2027</p><h1 class="section-title">Programme</h1><p class="lead mb-0">Retrouvez les conférences, ateliers et démonstrations de la journée.</p></div></section>
+<section class="container py-5">
+  {% for session in site.data.sessions %}
+    <article class="session-card session-{{ session.kind }}">
+      <div class="d-flex flex-column flex-md-row gap-3">
+
+        <div class="session-time">
+          {{ session.time }}–{{ session.end }}
+        </div>
+
+        <div class="flex-grow-1">
+
+          <h2 class="h5 section-title">
+            {{ session.title }}
+            {% include kind-badge.html kind=session.kind %}
+          </h2>
+
+          <p class="text-secondary small">
+            Lieu : {{ session.room }}
+          </p>
+
+          {% for talk in session.talks %}
+            {% assign speaker = site.data.speakers | where: "id", talk.speaker | first %}
+            <div class="border-top pt-2 mt-2">
+              <strong>{{ talk.title }}</strong>
+              {% if speaker %}
+                <span class="text-secondary">— {{ speaker.name }}</span>
+              {% else %}
+                <span class="text-danger">— Intervenant à préciser</span>
+              {% endif %}
+            </div>
+          {% endfor %}
+
+        </div>
+      </div>
+    </article>
+  {% endfor %}
+</section>
