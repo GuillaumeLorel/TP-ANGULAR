@@ -1,0 +1,30 @@
+# Liste des participants, affichée sur la page Participants.
+# Pour ajouter un participant : copier un bloc (du tiret jusqu'à organization),
+# le coller à la fin du fichier et changer les valeurs.
+- name: "Léa Fontaine"
+  status: "Étudiante M2 CIM"
+  organization: "Université Lumière Lyon 2"
+
+- name: "Hugo Marchand"
+  status: "Étudiant M2 CIM"
+  organization: "Université Lumière Lyon 2"
+
+- name: "Camille Roussel"
+  status: "Doctorante"
+  organization: "Laboratoire LIRIS"
+
+- name: "Sarah Nguyen"
+  status: "Ingénieure image"
+  organization: "VisioTech"
+
+- name: "Thomas Girard"
+  status: "Développeur 3D"
+  organization: "Studio PixelLab"
+
+- name: "Inès Haddad"
+  status: "Chargée de projets multimédia"
+  organization: "Musée des Confluences"
+
+- name: "Nathan Moreau"
+  status: "Étudiant M2 CIM"
+  organization: "Université Lumière Lyon 2"

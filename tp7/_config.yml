@@ -8,7 +8,6 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - README.md
-  - SUJET_TP.md
-  - CORRIGE.md
-  - TP6.pdf
-  - Rapport_TP6_LOREL_Guillaume.pdf
+  - "*.pdf"
+  - "*.mp4"
+  - "*.txt"
